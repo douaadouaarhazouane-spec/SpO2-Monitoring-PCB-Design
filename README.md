@@ -12,6 +12,8 @@ conditioning, amplification and filtering.
 ![SpO2 Electronic Schematic](SpO2_Circuit_Schematic.png)
 ### PCB Design and Routing
 
+
+
 The PCB layout was developed using KiCad,
 including component placement, signal routing,
 vias, and electrical connections.
@@ -39,3 +41,18 @@ to evaluate the behavior of the electronic circuit.
 ### Oscilloscope Demonstration
 
 [Watch the PPG signal test](SpO2_PPG_Oscilloscope_Test.mp4)
+
+**SpO₂ – Breadboard Prototype and Experimental Testing**
+
+This photograph shows the experimental setup of the analog signal-conditioning circuit assembled on a breadboard and connected to an Arduino Mega 2560.
+
+The prototype was used to investigate signal acquisition and evaluate the circuit's behavior before PCB implementation.
+
+## Experimental Prototype
+
+The analog signal-conditioning circuit was
+assembled on a breadboard and connected to
+an Arduino Mega 2560 for experimental testing.
+
+![SpO2 Breadboard Prototype](SpO2_Breadboard_Prototype.png)
+
