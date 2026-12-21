@@ -10,3 +10,10 @@ LM324 operational amplifiers for analog signal
 conditioning, amplification and filtering.
 
 ![SpO2 Electronic Schematic](SpO2_Circuit_Schematic.png)
+### PCB Design and Routing
+
+The PCB layout was developed using KiCad,
+including component placement, signal routing,
+vias, and electrical connections.
+
+![PCB Layout](SpO2_PCB_Layout.png)
