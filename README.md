@@ -83,3 +83,23 @@ a MAX30102 reference sensor.
 This is an educational prototype, not a
 clinically validated medical device.
 
+
+## PCB Fabrication and Assembly
+
+Following the schematic design and PCB routing
+in KiCad, the electronic board was fabricated
+and assembled.
+
+The photographs below show the physical board
+with its soldered electronic components.
+
+### Top View – Assembled PCB
+
+![Assembled PCB](SpO2_Fabricated_PCB_Top.jpeg)
+
+### Bottom View – Soldering and Copper Tracks
+
+![PCB Bottom](SpO2_Fabricated_PCB_Bottom.jpeg)
+
+The experimental signal measurements were also
+performed using a breadboard prototype.
