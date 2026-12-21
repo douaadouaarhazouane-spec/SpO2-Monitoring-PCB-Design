@@ -1,2 +1,8 @@
-# SpO2-Monitoring-PCB-Design
-Design and prototyping of a SpO2 measurement circuit using KiCad, analog signal conditioning, and experimental validation.
+
+## Electronic Circuit Schematic
+
+The circuit was designed using KiCad and includes
+LM324 operational amplifiers for analog signal
+conditioning, amplification and filtering.
+
+![SpO2 Electronic Schematic](SpO2_Circuit_Schematic.png)
