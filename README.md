@@ -55,3 +55,31 @@ and connected to an Arduino Mega 2560 for testing.
 
 ![SpO2 Breadboard Prototype](SpO2_Breadboard_Prototype.jpeg)
 
+
+## Experimental Results
+
+The analog circuit was assembled on a breadboard
+and tested using an Arduino board.
+
+The PPG signal was acquired and analyzed using
+an oscilloscope and MATLAB.
+
+### PPG Signal Acquisition
+![PPG Signal](SpO2_PPG_Arduino_Signal.png)
+
+### MATLAB Signal Analysis
+![MATLAB Signal](SpO2_PPG_MATLAB_Signal.png)
+
+### Frequency Analysis (FFT)
+![FFT Result](SpO2_FFT_Result.png)
+
+The dominant frequency was approximately 1.48 Hz,
+corresponding to a heart rate of about 89 bpm.
+
+Preliminary SpO2 estimates ranged from 95% to 99%
+during the reported tests, with comparison against
+a MAX30102 reference sensor.
+
+This is an educational prototype, not a
+clinically validated medical device.
+
