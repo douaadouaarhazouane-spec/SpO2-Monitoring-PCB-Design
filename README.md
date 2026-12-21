@@ -1,3 +1,7 @@
+**Electronic Circuit Schematic – SpO₂ Measurement**
+
+Schematic designed using KiCad for an optical SpO₂ measurement system. The circuit includes analog signal-conditioning stages based on LM324 operational amplifiers, with amplification and filtering of the sensor signals before acquisition.
+
 
 ## Electronic Circuit Schematic
 
