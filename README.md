@@ -48,11 +48,10 @@ This photograph shows the experimental setup of the analog signal-conditioning c
 
 The prototype was used to investigate signal acquisition and evaluate the circuit's behavior before PCB implementation.
 
-### Experimental Prototype
+## Experimental Prototype
 
-The analog signal-conditioning circuit was assembled
-on a breadboard and connected to an Arduino Mega 2560
-for experimental testing.
+The analog circuit was assembled on a breadboard
+and connected to an Arduino Mega 2560 for testing.
 
-![SpO2 Breadboard Prototype](SpO2_Breadboard_Prototype.jpg)
+![SpO2 Breadboard Prototype](SpO2_Breadboard_Prototype.jpeg)
 
