@@ -17,3 +17,13 @@ including component placement, signal routing,
 vias, and electrical connections.
 
 ![PCB Layout](SpO2_PCB_Layout.png)
+### Top View
+
+![SpO2 PCB Top View](SpO2_PCB_Top_View.png)
+
+### Bottom View
+
+![SpO2 PCB Bottom View](SpO2_PCB_Bottom_View.png)
+
+These images show the PCB design visualization,
+not a manufactured board.
