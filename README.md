@@ -27,3 +27,15 @@ vias, and electrical connections.
 
 These images show the PCB design visualization,
 not a manufactured board.
+
+## Experimental Validation – PPG Signal
+
+The analog circuit was assembled on a breadboard
+to test the signal-conditioning stages before PCB fabrication.
+
+The PPG signal was observed using an oscilloscope
+to evaluate the behavior of the electronic circuit.
+
+### Oscilloscope Demonstration
+
+[Watch the PPG signal test](SpO2_PPG_Oscilloscope_Test.mp4)
